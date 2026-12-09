@@ -2,9 +2,9 @@
 title: "TOAD v1.0: A Python Framework for Detecting Abrupt Shifts and Coherent Spatial Domains in Earth-System Data"
 collection: publications_preprints
 permalink: /publications/preprints/harteg-2026
-citation: "Harteg, J., Röhrich, L., De Maeyer, K., <b>Garbe, J.</b>, Sakschewski, B., Klose, A. K., Donges, J. F., Winkelmann, R., Loriani, S.: <i>TOAD v1.0: A Python Framework for Detecting Abrupt Shifts and Coherent Spatial Domains in Earth-System Data</i>, Geoscientific Model Development, in review, DOI: <a href='https://doi.org/10.5194/egusphere-2026-356'>10.5194/egusphere-2026-356</a> [preprint], 2026."
+citation: "Harteg, J., Röhrich, L., De Maeyer, K., <b>Garbe, J.</b>, Sakschewski, B., Klose, A. K., Donges, J. F., Winkelmann, R., Loriani, S.: <i>TOAD v1.0: A Python Framework for Detecting Abrupt Shifts and Coherent Spatial Domains in Earth-System Data</i>, Geoscientific Model Development, accepted, DOI: <a href='https://doi.org/10.5194/egusphere-2026-356'>10.5194/egusphere-2026-356</a> [preprint], 2026."
 doi: 10.5194/egusphere-2026-356
-date: 2026-01-29
+date: 2026-12-09
 venue: "Geoscientific Model Development"
 ---
 

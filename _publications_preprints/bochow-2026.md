@@ -2,9 +2,9 @@
 title: "Informing low-order models of climate tipping elements using outputs from higher-complexity Earth system models"
 collection: publications_preprints
 permalink: /publications/preprints/bochow-2026
-citation: "Bochow, N., Krönke, J., <b>Garbe, J.</b>, Wunderling, N.: <i>Informing low-order models of climate tipping elements using outputs from higher-complexity Earth system models</i>, Earth System Dynamics, in review, DOI: <a href='https://doi.org/10.5194/egusphere-2026-614'>10.5194/egusphere-2026-614</a> [preprint], 2026."
+citation: "Bochow, N., Krönke, J., <b>Garbe, J.</b>, Wunderling, N.: <i>Informing low-order models of climate tipping elements using outputs from higher-complexity Earth system models</i>, Earth System Dynamics, accepted, DOI: <a href='https://doi.org/10.5194/egusphere-2026-614'>10.5194/egusphere-2026-614</a> [preprint], 2026."
 doi: 10.5194/egusphere-2026-614
-date: 2026-02-18
+date: 2026-12-04
 venue: "Earth System Dynamics"
 ---
 
